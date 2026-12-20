@@ -30,6 +30,8 @@ Hooks for account protection, compliance, and risk management.
 General-purpose hooks for data management and community features.
 - **NoteHook**: On-chain note storage and management.
 - **Birthday Card**: Community celebration hook for Xahau's anniversary.
+- **URIToken Voucher**: Two-hook set that locks one URIToken as a voucher and delivers it to the claim account that invokes with the URIToken ID. Voucher logic by Satish (technotip).
+- **URIToken Voucher Blob**: Two-hook set that locks one URIToken as a voucher and delivers it on a signed 117-byte Ed25519 claim blob (Wietse Wind voucher spec). Voucher logic by Satish (technotip).
 
 ### 🤝 Beneficiary Collection
 Automated distribution and inheritance tools.
